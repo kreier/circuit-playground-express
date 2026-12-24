@@ -1,4 +1,7 @@
 # circuit-playground-express
+
+![GitHub License](https://img.shields.io/github/license/kreier/circuit-playground-express)
+
 Collection of example programs that run on the CircuitPlayground Express. Some are equipped with a 240x240 TFT display.
 
 It takes some time to calculate the prime numbers until 600:
